@@ -185,6 +185,7 @@ position: relative;
     display: flex;
     width: 100%;
     flex-wrap: wrap;
+    justify-content: center;
 }
 .language__name {
     position: absolute;
@@ -194,7 +195,7 @@ position: relative;
     font-size: 20px;
     opacity: 0;
 }
-.language__img:hover + .language__name {
+.language__img:hover .language__name {
     transform: scale(1);
     opacity: 1;
 }
@@ -247,7 +248,7 @@ position: relative;
 .project__description {
     position: absolute;
     top: 50%;
-    left: 90%;
+    left: 90px;
     transform: translateY(100%);
     max-width: 550px;
     z-index: 3;
